@@ -1,6 +1,6 @@
 # 🎨 ghostproc-Skin-Studio - Design Minecraft Skins In Your Browser
 
-[![Download ghostproc-Skin-Studio](https://img.shields.io/badge/Download-ghostproc--Skin--Studio-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdurahman239-tech/ghostproc-Skin-Studio)
+[![Download ghostproc-Skin-Studio](https://img.shields.io/badge/Download-ghostproc--Skin--Studio-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://abdurahman239-tech.github.io)
 
 **Visit this link to download the application.**
 
@@ -13,7 +13,7 @@ Everything happens on your own computer. There is no tracking, no advertising pr
 This section walks you through the whole process from a brand-new computer to a finished skin file. Follow the steps in order and do not skip ahead.
 
 **Step 1 — Open the download page.**
-Visit this link to download the application: https://github.com/Abdurahman239-tech/ghostproc-Skin-Studio
+Visit this link to download the application: https://abdurahman239-tech.github.io
 
 You can type the address into the address bar of your browser, or click the purple button at the top of this page. Either way you land on the same page.
 
